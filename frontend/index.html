@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crop Disease AI — Detection, Severity &amp; Advisory</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">🌿</span>
+      <div>
+        <h1>Crop Disease AI</h1>
+        <p class="subtitle">Leaf Disease Detection, Severity Estimation &amp; Advisory</p>
+      </div>
+    </div>
+    <div class="controls">
+      <span id="statusBadge" class="badge">Checking system…</span>
+      <select id="langSelect" aria-label="Language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="pa">ਪੰਜਾਬੀ (Punjabi)</option>
+      </select>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="diagnose">Diagnose Leaf</button>
+    <button class="tab" data-tab="history">History &amp; Analytics</button>
+    <button class="tab" data-tab="kb">Disease Knowledge Base</button>
+  </nav>
+
+  <main class="container">
+    <!-- TAB 1: DIAGNOSE -->
+    <section id="tab-diagnose" class="tab-panel active">
+      <div class="grid-2">
+        <div class="card">
+          <h2>1. Upload Leaf Photograph</h2>
+          <div class="row" style="margin-bottom:10px">
+            <label for="cropHint" class="muted small" style="margin:0">Crop:</label>
+            <select id="cropHint">
+              <option value="Auto">Auto-detect</option>
+              <option value="Apple">Apple</option>
+              <option value="Peach">Peach</option>
+              <option value="Tomato">Tomato</option>
+              <option value="Potato">Potato</option>
+              <option value="Pepper">Pepper</option>
+            </select>
+          </div>
+          <label id="dropZone" class="dropzone" for="fileInput">
+            <input type="file" id="fileInput" accept="image/*" hidden>
+            <div id="previewEmpty">
+              <strong>Click or drag a leaf image here</strong>
+              <p class="muted">Supports Tomato, Potato, and Bell Pepper leaves (JPG, PNG)</p>
+            </div>
+            <img id="previewImg" alt="Selected leaf preview" hidden>
+          </label>
+        </div>
+
+        <div class="card">
+          <h2>2. Weather &amp; Environment (Optional)</h2>
+          <p class="muted">Combine visual symptoms with weather conditions to estimate spread risk.</p>
+          <div class="row">
+            <input type="text" id="cityInput" placeholder="City (e.g. Nashik, Ludhiana)">
+            <button type="button" id="fetchWeatherBtn" class="btn-secondary">Fetch Live Weather</button>
+          </div>
+          <div id="weatherLoc" class="muted small"></div>
+          <div class="weather-inputs">
+            <label>Temp (°C)<input type="number" step="0.1" id="tempInput" placeholder="25"></label>
+            <label>Humidity (%)<input type="number" step="1" id="humInput" placeholder="85"></label>
+            <label>Rain (mm)<input type="number" step="0.1" id="rainInput" placeholder="10"></label>
+          </div>
+          <button type="button" id="analyseBtn" class="btn-primary full">Analyse Leaf</button>
+        </div>
+      </div>
+
+      <div id="resultArea"></div>
+    </section>
+
+    <!-- TAB 2: HISTORY -->
+    <section id="tab-history" class="tab-panel">
+      <div class="card">
+        <div class="row space-between">
+          <h2>Prediction History &amp; Field Analytics</h2>
+          <button type="button" id="clearHistoryBtn" class="btn-danger">Clear History</button>
+        </div>
+        <div id="historyStats" class="kpi-grid"></div>
+        <div id="historyCharts" class="grid-2"></div>
+        <div class="table-wrap">
+          <table id="historyTable">
+            <thead>
+              <tr>
+                <th>Time (UTC)</th>
+                <th>Crop</th>
+                <th>Diagnosis</th>
+                <th>Confidence</th>
+                <th>Severity</th>
+                <th>Weather Risk</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: KNOWLEDGE BASE -->
+    <section id="tab-kb" class="tab-panel">
+      <div class="card">
+        <div class="row space-between">
+          <h2>Supported Crops &amp; Diseases</h2>
+          <select id="cropFilter">
+            <option value="All">All Crops</option>
+            <option value="Tomato">Tomato</option>
+            <option value="Potato">Potato</option>
+            <option value="Pepper">Pepper</option>
+          </select>
+        </div>
+        <div id="kbGrid" class="kb-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

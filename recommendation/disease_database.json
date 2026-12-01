@@ -1,0 +1,617 @@
+{
+  "Apple___Apple_scab": {
+    "crop": "Apple",
+    "name": "Apple scab",
+    "cause": "Fungus (Venturia inaequalis)",
+    "symptoms": "Olive-green to dark brown velvety spots on leaves, often along veins; may cause leaf curling and premature drop.",
+    "steps": [
+      "Remove fallen infected leaves from around the tree to reduce overwintering spores.",
+      "Prune canopy to improve air circulation and light penetration.",
+      "Avoid overhead irrigation that keeps foliage wet.",
+      "Consult your local agricultural extension for approved fungicide timing and resistant varieties."
+    ],
+    "hi": {
+      "name": "सेब का पपड़ी रोग (Apple scab)",
+      "symptoms": "पत्तियों पर जैतूनी-हरे से गहरे भूरे मखमली धब्बे, अक्सर नसों के साथ; पत्तियां मुड़ सकती हैं।",
+      "steps": [
+        "पेड़ के आस-पास गिरी हुई संक्रमित पत्तियों को हटाएं।",
+        "हवा के प्रवाह और रोशनी के लिए छंटाई करें।",
+        "ऊपर से सिंचाई से बचें।",
+        "स्थानीय कृषि विस्तार केंद्र से अनुमोदित प्रबंधन सलाह लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸੇਬ ਦਾ ਖੁਰਕ ਰੋਗ (Apple scab)",
+      "symptoms": "ਪੱਤਿਆਂ 'ਤੇ ਜੈਤੂਨੀ-ਹਰੇ ਤੋਂ ਗੂੜ੍ਹੇ ਭੂਰੇ ਮਖਮਲੀ ਧੱਬੇ।",
+      "steps": [
+        "ਦਰੱਖ਼ਤ ਦੁਆਲੇ ਡਿੱਗੇ ਪ੍ਰਭਾਵਿਤ ਪੱਤੇ ਹਟਾਓ।",
+        "ਹਵਾ ਦੇ ਪ੍ਰਵਾਹ ਲਈ ਛਾਂਟੀ ਕਰੋ।",
+        "ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਤੋਂ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Apple___Black_rot": {
+    "crop": "Apple",
+    "name": "Black rot",
+    "cause": "Fungus (Botryosphaeria obtusa)",
+    "symptoms": "Expanding brown 'frog-eye' leaf spots with concentric rings and dark margins; fruit develops black, shrivelled rot.",
+    "steps": [
+      "Prune dead or cankered wood and remove mummified fruit from the tree and ground.",
+      "Maintain tree vigour with balanced nutrition and adequate watering.",
+      "Improve canopy airflow through proper spacing and pruning.",
+      "Contact your local agricultural extension for approved management options."
+    ],
+    "hi": {
+      "name": "सेब का काला सड़न रोग (Black rot)",
+      "symptoms": "पत्तियों पर भूरे 'मेंढक-आंख' धब्बे; फल पर काला सड़न विकसित होता है।",
+      "steps": [
+        "मृत या कैंकरयुक्त लकड़ी की छंटाई करें और ममीकृत फलों को हटाएं।",
+        "संतुलित पोषण और पर्याप्त सिंचाई से पेड़ की शक्ति बनाए रखें।",
+        "स्थानीय कृषि विस्तार केंद्र से अनुमोदित प्रबंधन सलाह लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸੇਬ ਦਾ ਕਾਲਾ ਗਲਣ ਰੋਗ (Black rot)",
+      "symptoms": "ਪੱਤਿਆਂ 'ਤੇ ਭੂਰੇ 'ਡੱਡੂ-ਅੱਖ' ਧੱਬੇ; ਫ਼ਲਾਂ 'ਤੇ ਕਾਲਾ ਗਲਣ ਹੁੰਦਾ ਹੈ।",
+      "steps": [
+        "ਮਰੀ ਹੋਈ ਲੱਕੜ ਦੀ ਛਾਂਟੀ ਕਰੋ ਅਤੇ ਸੁੱਕੇ ਫ਼ਲ ਹਟਾਓ।",
+        "ਸੰਤੁਲਿਤ ਖੁਰਾਕ ਅਤੇ ਸਹੀ ਸਿੰਚਾਈ ਨਾਲ ਦਰੱਖ਼ਤ ਦੀ ਤਾਕਤ ਬਣਾਈ ਰੱਖੋ।",
+        "ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਤੋਂ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "crop": "Apple",
+    "name": "Cedar apple rust",
+    "cause": "Fungus (Gymnosporangium juniperi-virginianae)",
+    "symptoms": "Bright yellow-orange spots on upper leaf surfaces with tube-like structures underneath; requires both apple and cedar/juniper hosts.",
+    "steps": [
+      "Remove nearby cedar or juniper trees if feasible, as the fungus alternates between hosts.",
+      "Inspect leaves regularly during wet spring weather when spore release peaks.",
+      "Prune and destroy heavily infected leaves and fruit.",
+      "Consult your local agricultural extension for resistant varieties and approved treatments."
+    ],
+    "hi": {
+      "name": "सेब का सीडार रस्ट रोग (Cedar apple rust)",
+      "symptoms": "पत्तियों की ऊपरी सतह पर चमकीले पीले-नारंगी धब्बे; नीचे नलीनुमा संरचनाएं।",
+      "steps": [
+        "यदि संभव हो तो पास के सीडार/जुनिपर पेड़ों को हटाएं।",
+        "बसंत के गीले मौसम में नियमित पत्तियों की जांच करें।",
+        "अधिक प्रभावित पत्तियों और फलों की छंटाई करें।",
+        "स्थानीय कृषि विस्तार केंद्र से प्रतिरोधी किस्मों और अनुमोदित उपचार की सलाह लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸੇਬ ਦਾ ਸੀਡਾਰ ਰਸਟ ਰੋਗ (Cedar apple rust)",
+      "symptoms": "ਪੱਤਿਆਂ ਦੀ ਉੱਪਰਲੀ ਸਤ੍ਹਾ 'ਤੇ ਚਮਕਦਾਰ ਪੀਲੇ-ਸੰਤਰੀ ਧੱਬੇ।",
+      "steps": [
+        "ਜੇ ਸੰਭਵ ਹੋਵੇ ਤਾਂ ਨੇੜਲੇ ਸੀਡਾਰ/ਜੁਨੀਪਰ ਦਰੱਖ਼ਤ ਹਟਾਓ।",
+        "ਬਸੰਤ ਦੇ ਸਿੱਲ੍ਹੇ ਮੌਸਮ ਵਿੱਚ ਪੱਤਿਆਂ ਦੀ ਨਿਯਮਿਤ ਜਾਂਚ ਕਰੋ।",
+        "ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਤੋਂ ਰੋਗ-ਰੋਧਕ ਕਿਸਮਾਂ ਅਤੇ ਪ੍ਰਮਾਣਿਤ ਇਲਾਜ ਬਾਰੇ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Apple___healthy": {
+    "crop": "Apple",
+    "name": "Healthy apple leaf",
+    "cause": "None",
+    "symptoms": "No visible disease symptoms.",
+    "steps": [
+      "Continue regular orchard scouting and balanced irrigation.",
+      "Maintain good canopy airflow through seasonal pruning."
+    ],
+    "hi": {
+      "name": "स्वस्थ सेब की पत्ती",
+      "symptoms": "कोई दृश्य रोग लक्षण नहीं।",
+      "steps": [
+        "बगीचे की नियमित निगरानी और संतुलित सिंचाई जारी रखें।",
+        "मौसमी छंटाई से पेड़ों में हवा का प्रवाह बनाए रखें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸਿਹਤਮੰਦ ਸੇਬ ਦਾ ਪੱਤਾ",
+      "symptoms": "ਬਿਮਾਰੀ ਦੇ ਕੋਈ ਲੱਛਣ ਨਹੀਂ ਹਨ।",
+      "steps": [
+        "ਬਾਗ਼ ਦੀ ਨਿਯਮਿਤ ਨਿਗਰਾਨੀ ਅਤੇ ਸੰਤੁਲਿਤ ਸਿੰਚਾਈ ਜਾਰੀ ਰੱਖੋ।",
+        "ਮੌਸਮੀ ਛਾਂਟੀ ਨਾਲ ਹਵਾ ਦਾ ਪ੍ਰਵਾਹ ਬਣਾਈ ਰੱਖੋ।"
+      ]
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "crop": "Tomato",
+    "name": "Bacterial spot",
+    "cause": "Bacterium (Xanthomonas spp.)",
+    "symptoms": "Small, dark, water-soaked spots on leaves that turn brown or black, sometimes with yellow halos.",
+    "steps": [
+      "Inspect nearby tomato and pepper plants for similar water-soaked spots.",
+      "Avoid working among wet plants to prevent spreading bacteria.",
+      "Remove heavily affected lower leaves and dispose of them away from the field.",
+      "Use pathogen-free seed or transplants and rotate away from solanaceous crops."
+    ],
+    "hi": {
+      "name": "जीवाणु धब्बा (Bacterial spot)",
+      "symptoms": "पत्तियों पर छोटे, गहरे, पानी से भीगे धब्बे जो बाद में भूरे या काले हो जाते हैं।",
+      "steps": [
+        "आस-पास के टमाटर और मिर्च के पौधों में ऐसे ही धब्बों की जांच करें।",
+        "गीले पौधों के बीच काम करने से बचें ताकि संक्रमण न फैले।",
+        "अधिक प्रभावित निचली पत्तियों को हटाकर खेत से दूर नष्ट करें।",
+        "स्थानीय कृषि विशेषज्ञ से प्रमाणित प्रबंधन सलाह लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਬੈਕਟੀਰੀਅਲ ਧੱਬਾ (Bacterial spot)",
+      "symptoms": "ਪੱਤਿਆਂ 'ਤੇ ਛੋਟੇ, ਗੂੜ੍ਹੇ, ਪਾਣੀ ਨਾਲ ਭਿੱਜੇ ਧੱਬੇ ਜੋ ਬਾਅਦ ਵਿੱਚ ਭੂਰੇ ਜਾਂ ਕਾਲੇ ਹੋ ਜਾਂਦੇ ਹਨ।",
+      "steps": [
+        "ਨੇੜਲੇ ਟਮਾਟਰ ਅਤੇ ਮਿਰਚ ਦੇ ਬੂਟਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਗਿੱਲੇ ਬੂਟਿਆਂ ਵਿੱਚ ਕੰਮ ਕਰਨ ਤੋਂ ਬਚੋ ਤਾਂ ਜੋ ਬਿਮਾਰੀ ਨਾ ਫੈਲੇ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਹੇਠਲੇ ਪੱਤਿਆਂ ਨੂੰ ਹਟਾ ਕੇ ਖੇਤ ਤੋਂ ਦੂਰ ਨਸ਼ਟ ਕਰੋ।",
+        "ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਤੋਂ ਪ੍ਰਮਾਣਿਤ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Tomato___Early_blight": {
+    "crop": "Tomato",
+    "name": "Early blight",
+    "cause": "Fungus (Alternaria solani)",
+    "symptoms": "Dark concentric-ring lesions, often with yellow halos, starting on older lower leaves.",
+    "steps": [
+      "Inspect nearby plants for similar spots, starting with lower leaves.",
+      "Remove heavily affected leaves and dispose of them away from the field.",
+      "Avoid overhead watering; water at the base and improve spacing and airflow.",
+      "Rotate crops next season; avoid planting tomato or potato in the same plot."
+    ],
+    "hi": {
+      "name": "अगेती झुलसा (Early blight)",
+      "symptoms": "पुरानी निचली पत्तियों पर गहरे छल्लेदार धब्बे, जिनके चारों ओर पीला घेरा हो सकता है।",
+      "steps": [
+        "निचली पत्तियों से शुरू करते हुए आस-पास के पौधों की जांच करें।",
+        "अधिक प्रभावित पत्तियों को हटाकर खेत से दूर सुरक्षित नष्ट करें।",
+        "ऊपर से सिंचाई से बचें; जड़ के पास पानी दें और हवा का प्रवाह बढ़ाएं।",
+        "अगले मौसम में फसल चक्र अपनाएं और उसी स्थान पर टमाटर या आलू न लगाएं।"
+      ]
+    },
+    "pa": {
+      "name": "ਅਗੇਤਾ ਝੁਲਸ ਰੋਗ (Early blight)",
+      "symptoms": "ਪੁਰਾਣੇ ਹੇਠਲੇ ਪੱਤਿਆਂ 'ਤੇ ਗੂੜ੍ਹੇ ਗੋਲ ਧੱਬੇ, ਜਿਨ੍ਹਾਂ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਪੀਲਾ ਘੇਰਾ ਹੋ ਸਕਦਾ ਹੈ।",
+      "steps": [
+        "ਹੇਠਲੇ ਪੱਤਿਆਂ ਤੋਂ ਸ਼ੁਰੂ ਕਰਕੇ ਨੇੜਲੇ ਬੂਟਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਪੱਤਿਆਂ ਨੂੰ ਹਟਾ ਕੇ ਖੇਤ ਤੋਂ ਦੂਰ ਨਸ਼ਟ ਕਰੋ।",
+        "ਉੱਪਰੋਂ ਪਾਣੀ ਦੇਣ ਤੋਂ ਬਚੋ; ਜੜ੍ਹਾਂ ਕੋਲ ਪਾਣੀ ਦਿਓ ਅਤੇ ਹਵਾ ਦੀ ਆਵਾਜਾਈ ਵਧਾਓ।",
+        "ਅਗਲੇ ਸੀਜ਼ਨ ਵਿੱਚ ਫ਼ਸਲੀ ਚੱਕਰ ਅਪਣਾਓ।"
+      ]
+    }
+  },
+  "Tomato___Late_blight": {
+    "crop": "Tomato",
+    "name": "Late blight",
+    "cause": "Oomycete (Phytophthora infestans)",
+    "symptoms": "Water-soaked dark patches that enlarge rapidly, with white mouldy growth underneath in humid weather.",
+    "steps": [
+      "Treat as urgent: late blight spreads rapidly in cool, wet weather.",
+      "Isolate or remove infected plants/leaves and dispose of them safely away from healthy crops.",
+      "Avoid overhead irrigation and monitor neighbouring tomato and potato plots.",
+      "Contact your local agricultural extension service promptly for approved management options."
+    ],
+    "hi": {
+      "name": "पछेती झुलसा (Late blight)",
+      "symptoms": "पानी से भीगे गहरे धब्बे जो तेजी से बढ़ते हैं, नम मौसम में नीचे सफेद फफूंद दिख सकती है।",
+      "steps": [
+        "इसे तुरंत गंभीर मानें: ठंडे और नम मौसम में यह रोग बहुत तेजी से फैलता है।",
+        "संक्रमित पत्तियों या पौधों को अलग करें और स्वस्थ फसल से दूर नष्ट करें।",
+        "ऊपर से सिंचाई बंद करें और आस-पास के टमाटर व आलू के खेतों की निगरानी करें।",
+        "अनुमोदित उपचार विकल्पों के लिए तुरंत स्थानीय कृषि विस्तार केंद्र से संपर्क करें।"
+      ]
+    },
+    "pa": {
+      "name": "ਪਛੇਤਾ ਝੁਲਸ ਰੋਗ (Late blight)",
+      "symptoms": "ਪਾਣੀ ਨਾਲ ਭਿੱਜੇ ਗੂੜ੍ਹੇ ਧੱਬੇ ਜੋ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਦੇ ਹਨ, ਨਮੀ ਵਿੱਚ ਹੇਠਾਂ ਚਿੱਟੀ ਉੱਲੀ ਦਿਖ ਸਕਦੀ ਹੈ।",
+      "steps": [
+        "ਇਸਨੂੰ ਤੁਰੰਤ ਗੰਭੀਰ ਸਮਝੋ: ਠੰਢੇ ਅਤੇ ਸਿੱਲ੍ਹੇ ਮੌਸਮ ਵਿੱਚ ਇਹ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਦਾ ਹੈ।",
+        "ਪ੍ਰਭਾਵਿਤ ਪੱਤੇ ਜਾਂ ਬੂਟੇ ਵੱਖ ਕਰੋ ਅਤੇ ਸਿਹਤਮੰਦ ਫ਼ਸਲ ਤੋਂ ਦੂਰ ਨਸ਼ਟ ਕਰੋ।",
+        "ਉੱਪਰੋਂ ਸਿੰਚਾਈ ਬੰਦ ਕਰੋ ਅਤੇ ਨੇੜਲੇ ਟਮਾਟਰ/ਆਲੂ ਦੇ ਖੇਤਾਂ ਦੀ ਨਿਗਰਾਨੀ ਕਰੋ।",
+        "ਪ੍ਰਮਾਣਿਤ ਇਲਾਜ ਲਈ ਤੁਰੰਤ ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਵਿਭਾਗ ਨਾਲ ਸੰਪਰਕ ਕਰੋ।"
+      ]
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "crop": "Tomato",
+    "name": "Leaf mould",
+    "cause": "Fungus (Passalora fulva / Fulvia fulva)",
+    "symptoms": "Pale green or yellow spots on upper leaf surfaces with olive-green to velvety brown mould underneath.",
+    "steps": [
+      "Improve ventilation and reduce humidity, especially in greenhouses or dense canopies.",
+      "Water early in the day at soil level so foliage dries quickly.",
+      "Remove and dispose of heavily infected lower leaves.",
+      "Consult local agricultural guidance for resistant varieties in future plantings."
+    ],
+    "hi": {
+      "name": "पत्ती फफूंद (Leaf mould)",
+      "symptoms": "पत्ती की ऊपरी सतह पर हल्के हरे या पीले धब्बे और निचली सतह पर मखमली जैतूनी-भूरे रंग की फफूंद।",
+      "steps": [
+        "विशेष रूप से पॉलीहाउस या घनी फसल में हवा का संचार बढ़ाएं और नमी कम करें।",
+        "सुबह के समय जड़ के पास सिंचाई करें ताकि पत्तियां जल्दी सूखें।",
+        "अधिक संक्रमित निचली पत्तियों को हटाकर नष्ट करें।"
+      ]
+    },
+    "pa": {
+      "name": "ਪੱਤਾ ਉੱਲੀ (Leaf mould)",
+      "symptoms": "ਪੱਤੇ ਦੇ ਉੱਪਰਲੇ ਪਾਸੇ ਹਲਕੇ ਹਰੇ ਜਾਂ ਪੀਲੇ ਧੱਬੇ ਅਤੇ ਹੇਠਾਂ ਮਖਮਲੀ ਭੂਰੀ ਉੱਲੀ।",
+      "steps": [
+        "ਖ਼ਾਸ ਕਰਕੇ ਪੌਲੀਹਾਊਸ ਜਾਂ ਸੰਘਣੀ ਫ਼ਸਲ ਵਿੱਚ ਹਵਾ ਦਾ ਪ੍ਰਵਾਹ ਵਧਾਓ ਅਤੇ ਨਮੀ ਘਟਾਓ।",
+        "ਸਵੇਰੇ ਜੜ੍ਹਾਂ ਕੋਲ ਪਾਣੀ ਦਿਓ ਤਾਂ ਜੋ ਪੱਤੇ ਜਲਦੀ ਸੁੱਕ ਜਾਣ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਹੇਠਲੇ ਪੱਤਿਆਂ ਨੂੰ ਹਟਾ ਕੇ ਨਸ਼ਟ ਕਰੋ।"
+      ]
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "crop": "Tomato",
+    "name": "Septoria leaf spot",
+    "cause": "Fungus (Septoria lycopersici)",
+    "symptoms": "Numerous small circular spots with dark brown margins and grey-white centres on older leaves.",
+    "steps": [
+      "Remove infected lower leaves and keep foliage dry by watering at the base.",
+      "Apply clean mulch around plants to reduce soil splash onto lower leaves.",
+      "Clean stakes, cages, and tools between seasons and practice crop rotation."
+    ],
+    "hi": {
+      "name": "सेप्टोरिया पत्ती धब्बा (Septoria leaf spot)",
+      "symptoms": "पुरानी पत्तियों पर कई छोटे गोल धब्बे जिनके किनारे गहरे भूरे और बीच का हिस्सा सलेटी-सफेद होता है।",
+      "steps": [
+        "संक्रमित निचली पत्तियों को हटा दें और जड़ के पास पानी देकर पत्तियों को सूखा रखें।",
+        "मिट्टी के छींटों से बचाने के लिए पौधों के चारों ओर साफ मल्च बिछाएं।",
+        "औजारों को साफ रखें और फसल चक्र अपनाएं।"
+      ]
+    },
+    "pa": {
+      "name": "ਸੈਪਟੋਰੀਆ ਪੱਤਾ ਧੱਬਾ (Septoria leaf spot)",
+      "symptoms": "ਪੁਰਾਣੇ ਪੱਤਿਆਂ 'ਤੇ ਕਈ ਛੋਟੇ ਗੋਲ ਧੱਬੇ ਜਿਨ੍ਹਾਂ ਦੇ ਕਿਨਾਰੇ ਗੂੜ੍ਹੇ ਭੂਰੇ ਅਤੇ ਵਿਚਕਾਰ ਸਲੇਟੀ-ਚਿੱਟਾ ਰੰਗ ਹੁੰਦਾ ਹੈ।",
+      "steps": [
+        "ਪ੍ਰਭਾਵਿਤ ਹੇਠਲੇ ਪੱਤੇ ਹਟਾਓ ਅਤੇ ਜੜ੍ਹਾਂ ਕੋਲ ਪਾਣੀ ਦੇ ਕੇ ਪੱਤਿਆਂ ਨੂੰ ਸੁੱਕਾ ਰੱਖੋ।",
+        "ਮਿੱਟੀ ਦੇ ਛਿੱਟਿਆਂ ਤੋਂ ਬਚਾਅ ਲਈ ਬੂਟਿਆਂ ਦੁਆਲੇ ਸਾਫ਼ ਮਲਚ ਪਾਓ।",
+        "ਸੰਦਾਂ ਨੂੰ ਸਾਫ਼ ਰੱਖੋ ਅਤੇ ਫ਼ਸਲੀ ਚੱਕਰ ਅਪਣਾਓ।"
+      ]
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "crop": "Tomato",
+    "name": "Two-spotted spider mite",
+    "cause": "Pest (Tetranychus urticae)",
+    "symptoms": "Fine yellow stippling on leaves, bronzing, and delicate webbing on the underside in hot, dry weather.",
+    "steps": [
+      "Check the undersides of leaves with a hand lens for tiny mites and fine webbing.",
+      "Avoid water stress; keep plants adequately irrigated as mites thrive in hot, dry conditions.",
+      "Remove heavily infested leaves and consult local extension advice for integrated pest management."
+    ],
+    "hi": {
+      "name": "दो-धब्बेदार मकड़ी घुन (Spider mite)",
+      "symptoms": "गर्म और शुष्क मौसम में पत्तियों पर बारीक पीले बिंदु और निचली सतह पर हल्का जाला।",
+      "steps": [
+        "पत्तियों के निचले हिस्से में छोटे घुन और बारीक जाले की जांच करें।",
+        "पौधों में पानी की कमी न होने दें क्योंकि सूखे मौसम में इनका प्रकोप बढ़ता है।",
+        "अधिक प्रभावित पत्तियों को हटाएं और समेकित कीट प्रबंधन के लिए कृषि विशेषज्ञ से सलाह लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਮੱਕੜੀ ਘੁਣ (Spider mite)",
+      "symptoms": "ਗਰਮ ਅਤੇ ਖੁਸ਼ਕ ਮੌਸਮ ਵਿੱਚ ਪੱਤਿਆਂ 'ਤੇ ਬਰੀਕ ਪੀਲੇ ਨਿਸ਼ਾਨ ਅਤੇ ਹੇਠਾਂ ਹਲਕਾ ਜਾਲਾ।",
+      "steps": [
+        "ਪੱਤਿਆਂ ਦੇ ਹੇਠਲੇ ਪਾਸੇ ਬਰੀਕ ਜਾਲੇ ਅਤੇ ਛੋਟੇ ਘੁਣਾਂ ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਬੂਟਿਆਂ ਨੂੰ ਪਾਣੀ ਦੀ ਕਮੀ ਨਾ ਆਉਣ ਦਿਓ ਕਿਉਂਕਿ ਖੁਸ਼ਕ ਮੌਸਮ ਵਿੱਚ ਇਹ ਵੱਧਦੇ ਹਨ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਪੱਤੇ ਹਟਾਓ ਅਤੇ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਤੋਂ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Tomato___Target_Spot": {
+    "crop": "Tomato",
+    "name": "Target spot",
+    "cause": "Fungus (Corynespora cassiicola)",
+    "symptoms": "Brown lesions with concentric rings and yellow margins that can coalesce and cause leaf drop.",
+    "steps": [
+      "Inspect nearby plants for similar concentric lesions.",
+      "Remove severely affected leaves and dispose of them safely away from the crop.",
+      "Reduce prolonged leaf wetness and improve canopy airflow."
+    ],
+    "hi": {
+      "name": "टारगेट स्पॉट (Target spot)",
+      "symptoms": "भूरे धब्बे जिनमें संकेंद्रित छल्ले और पीले किनारे होते हैं, जिससे पत्तियां गिर सकती हैं।",
+      "steps": [
+        "आस-पास के पौधों में ऐसे ही धब्बों की जांच करें।",
+        "गंभीर रूप से प्रभावित पत्तियों को हटाकर सुरक्षित नष्ट करें।",
+        "पत्तियों पर लंबे समय तक नमी रहने से रोकें और हवा का प्रवाह बढ़ाएं।"
+      ]
+    },
+    "pa": {
+      "name": "ਟਾਰਗੇਟ ਸਪਾਟ (Target spot)",
+      "symptoms": "ਭੂਰੇ ਧੱਬੇ ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਗੋਲ ਛੱਲੇ ਅਤੇ ਪੀਲੇ ਕਿਨਾਰੇ ਹੁੰਦੇ ਹਨ।",
+      "steps": [
+        "ਨੇੜਲੇ ਬੂਟਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਪੱਤਿਆਂ ਨੂੰ ਹਟਾ ਕੇ ਸੁਰੱਖਿਅਤ ਨਸ਼ਟ ਕਰੋ।",
+        "ਪੱਤਿਆਂ 'ਤੇ ਲੰਬੇ ਸਮੇਂ ਤੱਕ ਨਮੀ ਨਾ ਰਹਿਣ ਦਿਓ ਅਤੇ ਹਵਾ ਦਾ ਪ੍ਰਵਾਹ ਵਧਾਓ।"
+      ]
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "crop": "Tomato",
+    "name": "Tomato yellow leaf curl virus",
+    "cause": "Virus (TYLCV, transmitted by whiteflies)",
+    "symptoms": "Upward curling of leaves, yellowing along leaf margins, and stunted plant growth.",
+    "steps": [
+      "Monitor for whiteflies on the undersides of young leaves.",
+      "Remove and safely destroy severely infected young plants to limit virus spread.",
+      "Control weeds around the field that harbour whiteflies and use resistant varieties next season.",
+      "Consult your local agricultural extension office for whitefly management guidance."
+    ],
+    "hi": {
+      "name": "टमाटर पीला पर्ण कुंचन विषाणु (TYLCV)",
+      "symptoms": "पत्तियों का ऊपर की ओर मुड़ना, किनारों का पीला पड़ना और पौधे की वृद्धि रुकना।",
+      "steps": [
+        "नई पत्तियों के नीचे सफेद मक्खी (whitefly) की निगरानी करें।",
+        "विषाणु के फैलाव को रोकने के लिए गंभीर रूप से संक्रमित पौधों को हटाकर नष्ट करें।",
+        "खेत के आस-पास के खरपतवार साफ रखें और अगले मौसम में प्रतिरोधी किस्में लगाएं।"
+      ]
+    },
+    "pa": {
+      "name": "ਟਮਾਟਰ ਪੀਲਾ ਪੱਤਾ ਮਰੋੜ ਵਾਇਰਸ (TYLCV)",
+      "symptoms": "ਪੱਤਿਆਂ ਦਾ ਉੱਪਰ ਵੱਲ ਮੁੜਨਾ, ਕਿਨਾਰਿਆਂ ਦਾ ਪੀਲਾ ਪੈਣਾ ਅਤੇ ਬੂਟੇ ਦਾ ਵਾਧਾ ਰੁਕਣਾ।",
+      "steps": [
+        "ਨਵੇਂ ਪੱਤਿਆਂ ਦੇ ਹੇਠਾਂ ਚਿੱਟੀ ਮੱਖੀ (whitefly) ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਵਾਇਰਸ ਨੂੰ ਫੈਲਣ ਤੋਂ ਰੋਕਣ ਲਈ ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਬੂਟੇ ਹਟਾ ਕੇ ਨਸ਼ਟ ਕਰੋ।",
+        "ਖੇਤ ਦੁਆਲੇ ਨਦੀਨ ਸਾਫ਼ ਰੱਖੋ ਅਤੇ ਅਗਲੇ ਸੀਜ਼ਨ ਵਿੱਚ ਰੋਗ-ਰੋਧਕ ਕਿਸਮਾਂ ਬੀਜੋ।"
+      ]
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "crop": "Tomato",
+    "name": "Tomato mosaic virus",
+    "cause": "Virus (ToMV)",
+    "symptoms": "Light and dark green mottled mosaic patterns on leaves, sometimes with fern-like distortion.",
+    "steps": [
+      "Wash hands and disinfect pruning tools before handling healthy plants.",
+      "Remove severely affected plants and avoid tobacco use near tomato crops.",
+      "Use certified virus-free seed and resistant cultivars."
+    ],
+    "hi": {
+      "name": "टमाटर मोज़ेक विषाणु (ToMV)",
+      "symptoms": "पत्तियों पर हल्के और गहरे हरे रंग का चितकबरा पैटर्न और पत्तियों का मुड़ना।",
+      "steps": [
+        "स्वस्थ पौधों को छूने से पहले हाथ धोएं और कटाई के औजारों को कीटाणुरहित करें।",
+        "अधिक प्रभावित पौधों को हटा दें।",
+        "प्रमाणित विषाणु-मुक्त बीज और प्रतिरोधी किस्मों का उपयोग करें।"
+      ]
+    },
+    "pa": {
+      "name": "ਟਮਾਟਰ ਮੋਜ਼ੇਕ ਵਾਇਰਸ (ToMV)",
+      "symptoms": "ਪੱਤਿਆਂ 'ਤੇ ਹਲਕੇ ਅਤੇ ਗੂੜ੍ਹੇ ਹਰੇ ਰੰਗ ਦੇ ਧੱਬੇਦਾਰ ਨਿਸ਼ਾਨ।",
+      "steps": [
+        "ਸਿਹਤਮੰਦ ਬੂਟਿਆਂ ਨੂੰ ਛੂਹਣ ਤੋਂ ਪਹਿਲਾਂ ਹੱਥ ਧੋਵੋ ਅਤੇ ਸੰਦਾਂ ਨੂੰ ਸਾਫ਼ ਕਰੋ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਬੂਟਿਆਂ ਨੂੰ ਹਟਾ ਦਿਓ।",
+        "ਪ੍ਰਮਾਣਿਤ ਵਾਇਰਸ-ਮੁਕਤ ਬੀਜ ਅਤੇ ਰੋਗ-ਰੋਧਕ ਕਿਸਮਾਂ ਵਰਤੋ।"
+      ]
+    }
+  },
+  "Tomato___healthy": {
+    "crop": "Tomato",
+    "name": "Healthy tomato leaf",
+    "cause": "None",
+    "symptoms": "No visible disease symptoms.",
+    "steps": [
+      "Continue regular field monitoring and balanced watering.",
+      "Maintain good airflow and weed control around plants."
+    ],
+    "hi": {
+      "name": "स्वस्थ टमाटर की पत्ती",
+      "symptoms": "कोई दृश्य रोग लक्षण नहीं।",
+      "steps": [
+        "नियमित खेत निगरानी और संतुलित सिंचाई जारी रखें।",
+        "पौधों के चारों ओर हवा का प्रवाह और खरपतवार नियंत्रण बनाए रखें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸਿਹਤਮੰਦ ਟਮਾਟਰ ਦਾ ਪੱਤਾ",
+      "symptoms": "ਬਿਮਾਰੀ ਦੇ ਕੋਈ ਲੱਛਣ ਨਹੀਂ ਹਨ।",
+      "steps": [
+        "ਨਿਯਮਿਤ ਖੇਤ ਨਿਗਰਾਨੀ ਅਤੇ ਸੰਤੁਲਿਤ ਸਿੰਚਾਈ ਜਾਰੀ ਰੱਖੋ।",
+        "ਬੂਟਿਆਂ ਦੁਆਲੇ ਹਵਾ ਦਾ ਪ੍ਰਵਾਹ ਅਤੇ ਨਦੀਨ ਕੰਟਰੋਲ ਬਣਾਈ ਰੱਖੋ।"
+      ]
+    }
+  },
+  "Potato___Early_blight": {
+    "crop": "Potato",
+    "name": "Potato early blight",
+    "cause": "Fungus (Alternaria solani)",
+    "symptoms": "Dark brown concentric-ring spots on older leaves, often bordered by yellow tissue.",
+    "steps": [
+      "Inspect lower foliage across the field for expanding concentric spots.",
+      "Avoid overhead irrigation late in the day and maintain balanced plant nutrition.",
+      "Remove heavily blighted debris after harvest and rotate with non-host crops."
+    ],
+    "hi": {
+      "name": "आलू का अगेती झुलसा (Early blight)",
+      "symptoms": "पुरानी पत्तियों पर गहरे भूरे छल्लेदार धब्बे, जिनके किनारे पीले हो सकते हैं।",
+      "steps": [
+        "खेत में निचली पत्तियों पर फैलते हुए धब्बों की जांच करें।",
+        "शाम के समय ऊपर से सिंचाई से बचें और संतुलित पोषण बनाए रखें।",
+        "कटाई के बाद संक्रमित अवशेष हटाएं और फसल चक्र अपनाएं।"
+      ]
+    },
+    "pa": {
+      "name": "ਆਲੂ ਦਾ ਅਗੇਤਾ ਝੁਲਸ ਰੋਗ (Early blight)",
+      "symptoms": "ਪੁਰਾਣੇ ਪੱਤਿਆਂ 'ਤੇ ਗੂੜ੍ਹੇ ਭੂਰੇ ਗੋਲ ਧੱਬੇ।",
+      "steps": [
+        "ਖੇਤ ਵਿੱਚ ਹੇਠਲੇ ਪੱਤਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਸ਼ਾਮ ਨੂੰ ਉੱਪਰੋਂ ਸਿੰਚਾਈ ਤੋਂ ਬਚੋ ਅਤੇ ਸੰਤੁਲਿਤ ਖਾਦ ਪ੍ਰਬੰਧਨ ਰੱਖੋ।",
+        "ਵਾਢੀ ਤੋਂ ਬਾਅਦ ਪ੍ਰਭਾਵਿਤ ਰਹਿੰਦ-ਖੂੰਹਦ ਹਟਾਓ ਅਤੇ ਫ਼ਸਲੀ ਚੱਕਰ ਅਪਣਾਓ।"
+      ]
+    }
+  },
+  "Potato___Late_blight": {
+    "crop": "Potato",
+    "name": "Potato late blight",
+    "cause": "Oomycete (Phytophthora infestans)",
+    "symptoms": "Rapidly expanding dark water-soaked lesions on leaves and stems with white sporulation in humid weather.",
+    "steps": [
+      "Treat as urgent: late blight can destroy foliage and tubers rapidly in cool, humid weather.",
+      "Rogue and safely destroy isolated infected plants to slow spread.",
+      "Avoid harvesting wet tubers and contact your local agricultural extension office immediately."
+    ],
+    "hi": {
+      "name": "आलू का पछेती झुलसा (Late blight)",
+      "symptoms": "पत्तियों और तनों पर तेजी से फैलने वाले पानी से भीगे गहरे धब्बे और नमी में सफेद फफूंद।",
+      "steps": [
+        "इसे तुरंत गंभीर मानें: ठंडे व नम मौसम में यह फसल और कंदों को तेजी से नुकसान पहुंचा सकता है।",
+        "संक्रमित पौधों को सावधानी से निकालकर नष्ट करें।",
+        "तुरंत स्थानीय कृषि विस्तार कार्यालय से अनुमोदित सलाह प्राप्त करें।"
+      ]
+    },
+    "pa": {
+      "name": "ਆਲੂ ਦਾ ਪਛੇਤਾ ਝੁਲਸ ਰੋਗ (Late blight)",
+      "symptoms": "ਪੱਤਿਆਂ ਅਤੇ ਤਣਿਆਂ 'ਤੇ ਤੇਜ਼ੀ ਨਾਲ ਫੈਲਣ ਵਾਲੇ ਪਾਣੀ ਨਾਲ ਭਿੱਜੇ ਗੂੜ੍ਹੇ ਧੱਬੇ।",
+      "steps": [
+        "ਇਸਨੂੰ ਤੁਰੰਤ ਗੰਭੀਰ ਸਮਝੋ: ਠੰਢੇ ਅਤੇ ਸਿੱਲ੍ਹੇ ਮੌਸਮ ਵਿੱਚ ਇਹ ਤੇਜ਼ੀ ਨਾਲ ਨੁਕਸਾਨ ਕਰਦਾ ਹੈ।",
+        "ਪ੍ਰਭਾਵਿਤ ਬੂਟਿਆਂ ਨੂੰ ਸਾਵਧਾਨੀ ਨਾਲ ਪੁੱਟ ਕੇ ਨਸ਼ਟ ਕਰੋ।",
+        "ਤੁਰੰਤ ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਦਫ਼ਤਰ ਤੋਂ ਪ੍ਰਮਾਣਿਤ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Potato___healthy": {
+    "crop": "Potato",
+    "name": "Healthy potato leaf",
+    "cause": "None",
+    "symptoms": "No visible disease symptoms.",
+    "steps": [
+      "Continue regular scouting, especially during cool and humid weather.",
+      "Maintain good soil drainage and hilling around stems."
+    ],
+    "hi": {
+      "name": "स्वस्थ आलू की पत्ती",
+      "symptoms": "कोई दृश्य रोग लक्षण नहीं।",
+      "steps": [
+        "विशेषकर ठंडे और नम मौसम में नियमित निगरानी जारी रखें।",
+        "खेत में उचित जल निकासी बनाए रखें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸਿਹਤਮੰਦ ਆਲੂ ਦਾ ਪੱਤਾ",
+      "symptoms": "ਬਿਮਾਰੀ ਦੇ ਕੋਈ ਲੱਛਣ ਨਹੀਂ ਹਨ।",
+      "steps": [
+        "ਖ਼ਾਸ ਕਰਕੇ ਠੰਢੇ ਅਤੇ ਸਿੱਲ੍ਹੇ ਮੌਸਮ ਵਿੱਚ ਨਿਯਮਿਤ ਨਿਗਰਾਨੀ ਜਾਰੀ ਰੱਖੋ।",
+        "ਖੇਤ ਵਿੱਚ ਪਾਣੀ ਦੇ ਨਿਕਾਸ ਦਾ ਸਹੀ ਪ੍ਰਬੰਧ ਰੱਖੋ।"
+      ]
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "crop": "Peach",
+    "name": "Peach bacterial spot",
+    "cause": "Bacterium (Xanthomonas arboricola pv. pruni)",
+    "symptoms": "Small, water-soaked angular spots on leaves that turn purple-brown and may drop out, leaving shot-holes.",
+    "steps": [
+      "Avoid overhead irrigation and prune trees to improve air circulation.",
+      "Remove heavily infected twigs and fallen leaves during sanitation.",
+      "Maintain balanced tree nutrition and avoid excessive nitrogen.",
+      "Consult your local agricultural extension for resistant varieties and approved management."
+    ],
+    "hi": {
+      "name": "आड़ू का जीवाणु धब्बा (Peach bacterial spot)",
+      "symptoms": "पत्तियों पर छोटे पानी से भीगे कोणीय धब्बे जो बैंगनी-भूरे होकर झड़ सकते हैं (शॉट-होल)।",
+      "steps": [
+        "ऊपर से सिंचाई से बचें और हवा के प्रवाह के लिए छंटाई करें।",
+        "सफाई के दौरान अधिक संक्रमित टहनियों और गिरी पत्तियों को हटाएं।",
+        "संतुलित पोषण बनाए रखें और अनुमोदित प्रबंधन के लिए कृषि विशेषज्ञ से सलाह लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਆੜੂ ਦਾ ਬੈਕਟੀਰੀਅਲ ਧੱਬਾ (Peach bacterial spot)",
+      "symptoms": "ਪੱਤਿਆਂ 'ਤੇ ਛੋਟੇ ਪਾਣੀ ਨਾਲ ਭਿੱਜੇ ਧੱਬੇ ਜੋ ਭੂਰੇ ਹੋ ਕੇ ਡਿੱਗ ਸਕਦੇ ਹਨ (ਸ਼ਾਟ-ਹੋਲ)।",
+      "steps": [
+        "ਉੱਪਰੋਂ ਸਿੰਚਾਈ ਤੋਂ ਬਚੋ ਅਤੇ ਹਵਾ ਦੇ ਪ੍ਰਵਾਹ ਲਈ ਛਾਂਟੀ ਕਰੋ।",
+        "ਪ੍ਰਭਾਵਿਤ ਟਾਹਣੀਆਂ ਅਤੇ ਡਿੱਗੇ ਪੱਤੇ ਹਟਾਓ।",
+        "ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਤੋਂ ਪ੍ਰਮਾਣਿਤ ਸਲਾਹ ਲਓ।"
+      ]
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "crop": "Pepper",
+    "name": "Bell pepper bacterial spot",
+    "cause": "Bacterium (Xanthomonas spp.)",
+    "symptoms": "Small water-soaked lesions that turn dark brown/black with raised margins, causing yellowing and leaf drop.",
+    "steps": [
+      "Inspect neighbouring pepper and tomato plants for similar spots.",
+      "Avoid working in the field when foliage is wet.",
+      "Remove severely affected leaves and rotate out of pepper/tomato for 2-3 years."
+    ],
+    "hi": {
+      "name": "शिमला मिर्च जीवाणु धब्बा (Bacterial spot)",
+      "symptoms": "छोटे पानी से भीगे धब्बे जो गहरे भूरे या काले होकर पत्तियों को पीला कर गिरा सकते हैं।",
+      "steps": [
+        "आस-पास के मिर्च और टमाटर के पौधों की जांच करें।",
+        "जब पत्तियां गीली हों तो खेत में काम करने से बचें।",
+        "अधिक प्रभावित पत्तियों को हटाएं और 2-3 साल का फसल चक्र अपनाएं।"
+      ]
+    },
+    "pa": {
+      "name": "ਸ਼ਿਮਲਾ ਮਿਰਚ ਬੈਕਟੀਰੀਅਲ ਧੱਬਾ (Bacterial spot)",
+      "symptoms": "ਛੋਟੇ ਪਾਣੀ ਨਾਲ ਭਿੱਜੇ ਧੱਬੇ ਜੋ ਗੂੜ੍ਹੇ ਭੂਰੇ/ਕਾਲੇ ਹੋ ਜਾਂਦੇ ਹਨ ਅਤੇ ਪੱਤੇ ਝੜ ਸਕਦੇ ਹਨ।",
+      "steps": [
+        "ਨੇੜਲੇ ਮਿਰਚ ਅਤੇ ਟਮਾਟਰ ਦੇ ਬੂਟਿਆਂ ਦੀ ਜਾਂਚ ਕਰੋ।",
+        "ਜਦੋਂ ਪੱਤੇ ਗਿੱਲੇ ਹੋਣ ਤਾਂ ਖੇਤ ਵਿੱਚ ਕੰਮ ਕਰਨ ਤੋਂ ਬਚੋ।",
+        "ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਪੱਤੇ ਹਟਾਓ ਅਤੇ 2-3 ਸਾਲ ਦਾ ਫ਼ਸਲੀ ਚੱਕਰ ਅਪਣਾਓ।"
+      ]
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "crop": "Pepper",
+    "name": "Healthy bell pepper leaf",
+    "cause": "None",
+    "symptoms": "No visible disease symptoms.",
+    "steps": [
+      "Continue regular crop inspection and balanced irrigation.",
+      "Keep plant spacing open for good airflow."
+    ],
+    "hi": {
+      "name": "स्वस्थ शिमला मिर्च की पत्ती",
+      "symptoms": "कोई दृश्य रोग लक्षण नहीं।",
+      "steps": [
+        "नियमित फसल निरीक्षण और संतुलित सिंचाई जारी रखें।",
+        "हवा के प्रवाह के लिए पौधों के बीच उचित दूरी बनाए रखें।"
+      ]
+    },
+    "pa": {
+      "name": "ਸਿਹਤਮੰਦ ਸ਼ਿਮਲਾ ਮਿਰਚ ਦਾ ਪੱਤਾ",
+      "symptoms": "ਬਿਮਾਰੀ ਦੇ ਕੋਈ ਲੱਛਣ ਨਹੀਂ ਹਨ।",
+      "steps": [
+        "ਨਿਯਮਿਤ ਨਿਗਰਾਨੀ ਅਤੇ ਸੰਤੁਲਿਤ ਸਿੰਚਾਈ ਜਾਰੀ ਰੱਖੋ।",
+        "ਹਵਾ ਦੀ ਆਵਾਜਾਈ ਲਈ ਬੂਟਿਆਂ ਵਿੱਚ ਸਹੀ ਵਿੱਥ ਰੱਖੋ।"
+      ]
+    }
+  },
+  "_default": {
+    "crop": "Unknown",
+    "name": "Unconfirmed condition",
+    "cause": "Unknown (classifier not loaded or unrecognised class)",
+    "symptoms": "Visible leaf discoloration or lesion detected; exact pathogen not confirmed.",
+    "steps": [
+      "Inspect nearby plants for similar symptoms on upper and lower leaf surfaces.",
+      "Remove severely affected leaves where appropriate and dispose of them away from the field.",
+      "Avoid unnecessary leaf wetness and improve airflow around plants.",
+      "Consult your local agricultural extension office for a confirmed diagnosis."
+    ],
+    "hi": {
+      "name": "अपुष्ट स्थिति",
+      "symptoms": "पत्ती पर रंग परिवर्तन या धब्बे दिखे हैं; सटीक रोग की पुष्टि नहीं हुई है।",
+      "steps": [
+        "आस-पास के पौधों की ऊपरी और निचली पत्तियों पर ऐसे ही लक्षणों की जांच करें।",
+        "आवश्यकतानुसार अधिक प्रभावित पत्तियों को हटाकर खेत से दूर नष्ट करें।",
+        "सटीक निदान के लिए अपने स्थानीय कृषि विस्तार कार्यालय से परामर्श लें।"
+      ]
+    },
+    "pa": {
+      "name": "ਅਪੁਸ਼ਟ ਸਥਿਤੀ",
+      "symptoms": "ਪੱਤੇ 'ਤੇ ਰੰਗ ਬਦਲਾਅ ਜਾਂ ਧੱਬੇ ਦਿਖੇ ਹਨ; ਸਹੀ ਬਿਮਾਰੀ ਦੀ ਪੁਸ਼ਟੀ ਨਹੀਂ ਹੋਈ।",
+      "steps": [
+        "ਨੇੜਲੇ ਬੂਟਿਆਂ ਦੇ ਪੱਤਿਆਂ ਦੀ ਉੱਪਰੋਂ ਅਤੇ ਹੇਠੋਂ ਜਾਂਚ ਕਰੋ।",
+        "ਲੋੜ ਅਨੁਸਾਰ ਬਹੁਤ ਪ੍ਰਭਾਵਿਤ ਪੱਤਿਆਂ ਨੂੰ ਹਟਾ ਕੇ ਖੇਤ ਤੋਂ ਦੂਰ ਨਸ਼ਟ ਕਰੋ।",
+        "ਸਹੀ ਪਛਾਣ ਲਈ ਆਪਣੇ ਸਥਾਨਕ ਖੇਤੀਬਾੜੀ ਮਾਹਿਰ ਨਾਲ ਸਲਾਹ ਕਰੋ।"
+      ]
+    }
+  }
+}

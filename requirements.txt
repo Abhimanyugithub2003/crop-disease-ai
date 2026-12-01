@@ -1,0 +1,14 @@
+torch
+torchvision
+opencv-python-headless
+numpy
+scipy
+scikit-learn
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+requests
+pymongo
+pytest
+httpx
